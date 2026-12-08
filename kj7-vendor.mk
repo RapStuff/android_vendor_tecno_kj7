@@ -858,7 +858,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/networksetting.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/networksetting.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/smartcharging_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/smartcharging_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/tee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/tetheroffloadservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tetheroffloadservice.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/tran_tinymix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tran_tinymix.rc \
@@ -2072,7 +2071,6 @@ PRODUCT_PACKAGES += \
     libratconfig \
     librilfusion \
     libsl_fp_impl \
-    libsmartcharging \
     libtneclient \
     libtrancamJsonConvertor \
     libtrancam_filelockmgr \
@@ -2451,7 +2449,6 @@ PRODUCT_PACKAGES += \
     pnpmgr \
     rcs_volte_stack \
     rt5512_calibration \
-    smartcharging \
     smartpa_nvtest \
     st_factorytests-vendor \
     starter \
