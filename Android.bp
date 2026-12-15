@@ -26435,56 +26435,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdtsaudio",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/soundfx/libdtsaudio.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libaudioutils",
-                "liblog",
-                "libdts-eagle-shared",
-                "libsqlite",
-                "libcrypto",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/soundfx/libdtsaudio.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libaudioutils",
-                "liblog",
-                "libdts-eagle-shared",
-                "libsqlite",
-                "libcrypto",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "soundfx",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.mediatek.hardware.apmonitor@2.0",
     owner: "tecno",
     strip: {
