@@ -1611,6 +1611,8 @@ PRODUCT_PACKAGES += \
     libged \
     libgpu_aux \
     libgpud \
+    libmtk_mali_user \
+    vendor.mediatek.hardware.graphics-V1-ndk \
     libgralloc_extra \
     libgralloc_metadata \
     libgralloctypes_mtk \
