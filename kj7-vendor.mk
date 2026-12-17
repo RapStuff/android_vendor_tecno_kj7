@@ -1603,8 +1603,6 @@ PRODUCT_PACKAGES += \
     libcvsd_mtk \
     libdecrypt \
     libdre \
-    libdts-eagle-shared \
-    libdtsdsec \
     libdynamiclog \
     libfgauge_gm30 \
     libfile_op \
@@ -1886,7 +1884,6 @@ PRODUCT_PACKAGES += \
     s5khm6sx_mipi_raw_tuning \
     nfc_nci.st21nfc.st \
     libaudiopreprocessing_mtk \
-    libdtsaudio \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.audio@6.1 \
