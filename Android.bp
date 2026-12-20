@@ -357,55 +357,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libGLES_mali",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/egl/mt6789/libGLES_mali.so",
-            ],
-            shared_libs: [
-                "libr54shim",
-                "android.hardware.graphics.allocator-V2-ndk",
-                "libbinder_ndk",
-                "liblog",
-                "libbase",
-                "libnativewindow",
-                "libutils",
-                "android.hardware.graphics.mapper@4.0",
-                "libgralloctypes",
-                "libhidlbase",
-                "libgpu_aux",
-                "libion",
-                "libged",
-                "libgpud",
-                "libgralloc_extra",
-                "libgralloc_metadata",
-                "libgralloctypes_mtk",
-                "libcutils",
-                "libutilscallstack",
-                "libmtk_mali_user",
-                "vendor.mediatek.hardware.graphics-V1-ndk",
-                "libhardware",
-                "libdmabufheap",
-                "libz",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "egl/mt6789",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "android.hardware.audio@6.0-impl-mediatek",
     owner: "tecno",
     strip: {
@@ -11975,37 +11926,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmtk_bsg.so",
             ],
             shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmtk_mali_user",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmtk_mali_user.so",
-            ],
-            shared_libs: [
-                "libgralloc_extra",
-                "libutils",
-                "libutilscallstack",
-                "libcutils",
-                "liblog",
-                "libged",
-                "android.hardware.graphics.common@1.2-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -29229,24 +29149,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "manifest_hwcomposer.xml",
-    owner: "tecno",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_media_c2_V1_1_default.xml",
-    owner: "tecno",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_media_c2_V1_1_default.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "manifest_silead.xml",
     owner: "tecno",
     src: "proprietary/vendor/etc/vintf/manifest/manifest_silead.xml",
@@ -32028,13 +31930,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/jpegtool",
     symlink_target: "/vendor/bin/mt6789/jpegtool",
-}
-
-install_symlink {
-    name: "vendor_lib64_egl_libGLES_mali_so",
-    soc_specific: true,
-    installed_location: "lib64/egl/libGLES_mali.so",
-    symlink_target: "/vendor/lib64/egl/mt6789/libGLES_mali.so",
 }
 
 install_symlink {
@@ -35464,6 +35359,55 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libGLES_mali",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/egl/mt6789/libGLES_mali.so",
+            ],
+            shared_libs: [
+                "libr54shim",
+                "android.hardware.graphics.allocator-V2-ndk-hot60",
+                "libbinder_ndk",
+                "liblog",
+                "libbase",
+                "libnativewindow",
+                "libutils",
+                "android.hardware.graphics.mapper@4.0-hot60",
+                "libgralloctypes-hot60",
+                "libhidlbase",
+                "libgpu_aux",
+                "libion",
+                "libged",
+                "libgpud",
+                "libgralloc_extra",
+                "libgralloc_metadata",
+                "libgralloctypes_mtk",
+                "libcutils",
+                "libutilscallstack",
+                "libmtk_mali_user",
+                "vendor.mediatek.hardware.graphics-V1-ndk",
+                "libhardware",
+                "libdmabufheap",
+                "libz",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "egl/mt6789",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "hwcomposer.mtk_common",
     owner: "tecno",
     strip: {
@@ -37030,6 +36974,37 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmtk_mali_user",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmtk_mali_user.so",
+            ],
+            shared_libs: [
+                "libgralloc_extra",
+                "libutils",
+                "libutilscallstack",
+                "libcutils",
+                "liblog",
+                "libged",
+                "android.hardware.graphics.common@1.2-hot60",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libpq_sec",
     owner: "tecno",
     strip: {
@@ -37959,6 +37934,13 @@ install_symlink {
     soc_specific: true,
     installed_location: "bin/v3avpud-64b",
     symlink_target: "/vendor/bin/mt6789/v3avpud-64b.mt6789",
+}
+
+install_symlink {
+    name: "vendor_lib64_egl_libGLES_mali_so",
+    soc_specific: true,
+    installed_location: "lib64/egl/libGLES_mali.so",
+    symlink_target: "/vendor/lib64/egl/mt6789/libGLES_mali.so",
 }
 
 install_symlink {

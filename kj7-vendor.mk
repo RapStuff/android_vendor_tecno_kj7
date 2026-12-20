@@ -1236,7 +1236,6 @@ PRODUCT_PACKAGES += \
     libMEOW_gift \
     libMEOW_qt \
     libMEOW_trace \
-    libGLES_mali \
     android.hardware.audio@6.0-impl-mediatek \
     android.hardware.audio@7.0-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
@@ -1678,7 +1677,6 @@ PRODUCT_PACKAGES += \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
     libmtk_bsg \
-    libmtk_mali_user \
     libmtkares \
     libmtkcam_3rdparty.thread \
     libmtkcam_pipelinepolicy-aov \
@@ -2250,8 +2248,6 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils.xml \
     manifest_cameraprovider.xml \
     manifest_goodix.xml \
-    manifest_hwcomposer.xml \
-    manifest_media_c2_V1_1_default.xml \
     manifest_silead.xml \
     tranradionet-default.xml \
     vendor.mediatek.hardware.paytrigger@1.0-service.xml \
@@ -2353,7 +2349,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_camerahalserver \
     vendor_bin_dumpfaultd_mt6789 \
     vendor_bin_jpegtool \
-    vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_audio_primary_mt6789_so \
     vendor_lib64_hw_audio_r_submix_mt6789_so \
     vendor_lib64_hw_kmsetkey_default_so \
@@ -2783,6 +2778,7 @@ PRODUCT_PACKAGES += \
     android.hidl.memory@1.0-hot60 \
     android.system.suspend-V1-ndk-hot60 \
     arm.graphics-V5-ndk \
+    libGLES_mali \
     hwcomposer.mtk_common \
     android.hardware.graphics.allocator-V2-mediatek \
     mapper.mediatek \
@@ -2824,6 +2820,7 @@ PRODUCT_PACKAGES += \
     libgrallocusage-hot60 \
     libgz_uree \
     libmml \
+    libmtk_mali_user \
     libpq_sec \
     libpqframework \
     libpqhdrmetaparser \
@@ -2858,6 +2855,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek \
     vendor_bin_v3avpud-64b \
+    vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
     vendor_lib64_hw_mapper_mediatek_so \
     vendor_lib64_libaiselector_so \
