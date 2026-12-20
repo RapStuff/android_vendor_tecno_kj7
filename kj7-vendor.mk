@@ -1258,7 +1258,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.isphal@1.0-impl \
     vendor.mediatek.hardware.camera.isphal@1.1-impl \
     vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
-    vulkan.mali \
     paytrigger.trustonic \
     sensors.elliptic \
     sensors.mediatek.V2.0 \
@@ -2361,7 +2360,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_isphal@1_0-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_isphal@1_1-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_lomoeffect@1_0-impl_so \
-    vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_hw_sensors_mt6789_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
     vendor_lib64_fake_serial_yuv_IdxMgr_so \
@@ -2782,6 +2780,7 @@ PRODUCT_PACKAGES += \
     hwcomposer.mtk_common \
     android.hardware.graphics.allocator-V2-mediatek \
     mapper.mediatek \
+    vulkan.mali \
     vendor.mediatek.hardware.pq_aidl-impl \
     libaal_sec \
     libaegis_clientv \
@@ -2858,6 +2857,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
     vendor_lib64_hw_mapper_mediatek_so \
+    vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_libaiselector_so \
     vendor_lib64_libdpframework_so \
     vendor_lib64_libmtkcam_grallocutils_so \
