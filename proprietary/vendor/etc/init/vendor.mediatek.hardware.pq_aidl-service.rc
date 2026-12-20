@@ -1,7 +1,7 @@
 on post-fs-data
     mkdir /data/vendor/disp_pq 0770 system system
 service vender.mediatek.hardware.pq_aidl-default /vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service
-    class main
+    class hal
     user system
     group system graphics
     capabilities SYS_NICE
