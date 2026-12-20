@@ -791,12 +791,9 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml \
     vendor/tecno/kj7/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
     vendor/tecno/kj7/proprietary/vendor/etc/handset.wav:$(TARGET_COPY_OUT_VENDOR)/etc/handset.wav \
-    vendor/tecno/kj7/proprietary/vendor/etc/init.insmod.mt6789.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6789.cfg \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.clearkey.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.security.keymint-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.trustonic.rc \
@@ -816,7 +813,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.bip.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bip.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.bip_ap.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bip_ap.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.bt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bt_drv.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.cccifsd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccifsd.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.cccimdinit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccimdinit.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.cccirpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccirpcd.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.charger.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.charger.rc \
@@ -837,12 +833,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr_game_record.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr_game_record.gki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.thermal_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermal_core.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.tran_mcf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.tran_mcf.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.volte_imcb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_imcb.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.volte_imsm_93.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_imsm_93.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.volte_md_status.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_md_status.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.volte_stack.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_stack.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.volte_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_ua.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.wfca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wfca.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.wlan_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wlan_drv.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.wmt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wmt_drv.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.wod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wod.rc \
@@ -864,7 +854,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/tranradionet-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tranradionet-default.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/trustonic.mc_kmsetkey_ca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.mc_kmsetkey_ca.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.goodix.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.keymaster_attestation@1.1-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc \
@@ -872,7 +861,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.paytrigger@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.paytrigger@1.0-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.tranHwInfo@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.tranHwInfo@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.silead.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.silead.rc \
@@ -1227,7 +1215,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/firmware/st21nfc_fw7.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw7.bin \
     vendor/tecno/kj7/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
     vendor/tecno/kj7/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
-    vendor/tecno/kj7/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
     vendor/tecno/kj7/proprietary/vendor/media/license.lic:$(TARGET_COPY_OUT_VENDOR)/media/license.lic \
     vendor/tecno/kj7/proprietary/vendor/res/images/lcd_test_00.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_00.png \
     vendor/tecno/kj7/proprietary/vendor/res/images/lcd_test_01.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_01.png \
@@ -1238,6 +1225,9 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/rw.prop:$(TARGET_COPY_OUT_VENDOR)/rw.prop
 
 PRODUCT_PACKAGES += \
+    APUWareApusysServer \
+    APUWareHmpServer \
+    APUWareUtilsServer \
     AVCSecureVdecCA_510 \
     HEVCSecureVdecCA_510 \
     VP9SecureVdecCA_510 \
@@ -1249,22 +1239,30 @@ PRODUCT_PACKAGES += \
     libGLES_mali \
     android.hardware.audio@6.0-impl-mediatek \
     android.hardware.audio@7.0-impl-mediatek \
+    android.hardware.gnss-impl-mediatek \
+    android.hardware.gnss@2.1-impl-mediatek \
+    android.hardware.sensors@2.X-subhal-mediatek \
     android.hardware.thermal@2.0-impl \
     audio.primary.mediatek \
     audio.r_submix.mediatek \
     face.default \
+    fingerprint.silead.default \
+    gf_fingerprint.default \
     gps.default \
     kmsetkey.trustonic \
     libMcGatekeeper \
     libSoftGatekeeper \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
-    gralloc.common \
+    android.hardware.camera.provider@2.6-impl-mediatek \
     vendor.mediatek.hardware.camera.atms@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice@1.1-impl \
-    vendor.mediatek.hardware.pq@2.15-impl \
+    vendor.mediatek.hardware.camera.ccap@1.0-impl \
+    vendor.mediatek.hardware.camera.isphal@1.0-impl \
+    vendor.mediatek.hardware.camera.isphal@1.1-impl \
+    vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
     vulkan.mali \
     paytrigger.trustonic \
+    sensors.elliptic \
+    sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     thermal_hal \
     vendor.mediatek.hardware.bluetooth.audio@2.1-impl \
@@ -1274,6 +1272,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkpower@1.2-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
     vendor.mediatek.hardware.videotelephony@1.0-impl \
+    lbs_hidl_service-impl \
     libAVCSecureVencCA_510 \
     libCamera_gc32e1mipiraw_360VideoHDR \
     libCamera_gc32e1mipiraw_3rd_B612 \
@@ -1527,6 +1526,8 @@ PRODUCT_PACKAGES += \
     libCamera_s5khm6sxmipiraw_Video_Zoom2 \
     libDefaultFpsActor \
     libFrameRecord \
+    libFy-3A-Core \
+    libFy-3A-Param \
     libJpgEncPipe \
     libMcClient \
     libMtkOmxCore \
@@ -1535,13 +1536,32 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libSQLiteModule_VER_ALL \
     libTEECommon \
+    libTranExtImgThread \
+    libTranVideoFilter \
+    libTranVideoLuminousEffects \
+    libTranfacFunction \
     libTranfacOverlay \
+    libVkLayer_mtk_rt_sdk \
+    lib_eara_io_scndet \
+    lib_eara_io_service \
+    lib_eara_io_systracer \
+    lib_eara_io_timer \
+    lib_eara_io_util \
     lib_iir \
     lib_speech_enh \
+    libaacvibrator \
     libaal_cust \
     libaal_key \
     libaal_mtk \
     libadpcmdec_mtk \
+    libaibld \
+    libaipe_bokeh \
+    libaisel_kj7c \
+    libanc_hdr \
+    libanc_hdr_adapter_gc32e1_17201856_front_g97 \
+    libanc_hdr_adapter_s5khm6sx_17201842_back_g97 \
+    libancbase \
+    libancbase_848 \
     libapmonitor_vendor \
     libappgamepq \
     libapu_mdw \
@@ -1576,8 +1596,23 @@ PRODUCT_PACKAGES += \
     libbluetoothem_mtk \
     libbt-vendor \
     libbwc \
+    libc++_shared \
+    libcam.seninfn3d \
+    libcam3_tranelapsedtime \
+    libcam3_tranpriorityctrl \
     libcam3_transerverengine \
+    libcamalgo.3dnr \
+    libcamalgo.dngop \
+    libcamalgo.eis \
+    libcamalgo.fdft \
+    libcamalgo.fsc \
+    libcamalgo.gyro \
+    libcamalgo.lmv \
+    libcamalgo.n3d \
+    libcamalgo.nr \
+    libcamalgo.platform \
     libcamalgo.utility \
+    libcamalgo.warp \
     libcapctrl \
     libcares_naptr \
     libcarrierconfig \
@@ -1585,16 +1620,11 @@ PRODUCT_PACKAGES += \
     libcharon-ss \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
-    libcodec2_mtk_c2store \
-    libcodec2_mtk_vdec \
-    libcodec2_mtk_venc \
     libcodec2_soft_mtk_alacdec \
     libcodec2_soft_mtk_apedec \
     libcodec2_soft_mtk_imaadpcmdec \
     libcodec2_soft_mtk_mp3dec \
     libcodec2_soft_mtk_msadpcmdec \
-    libcodec2_vpp_qt_plugin \
-    libcodec2_vpp_rs_plugin \
     libconnfem \
     libcrypto-md \
     libcs_cs35l45_intf \
@@ -1602,27 +1632,31 @@ PRODUCT_PACKAGES += \
     libcustom_nvram \
     libcvsd_mtk \
     libdecrypt \
+    libdpfw_kj7cam \
     libdre \
     libdynamiclog \
-    libfgauge_gm30 \
+    libfft_vendor \
     libfile_op \
+    libforkexecwrap \
     libformatter_mtk \
     libfsmaudio \
-    libged \
+    libgf_hal \
     libgpu_aux \
-    libgpud \
-    libmtk_mali_user \
-    vendor.mediatek.hardware.graphics-V1-ndk \
-    libgralloc_extra \
-    libgralloc_metadata \
-    libgralloctypes_mtk \
+    libgwsd-ril \
+    libgwsdv2-ril \
+    libgwsdv3-ril \
     libgz_gp_client \
-    libgz_uree \
     libhdrvideo \
+    libheichal \
     libhevce_sb.ca7.android \
+    libhfmanager \
+    libhfmanagerwrapper \
+    libhwm \
     libhydra \
     libhyperion_hap_ca \
     libicd_decoder \
+    libifcutils_mtk \
+    libimagebuffer_wrapper \
     libimgsensorca \
     libimsg_log \
     libion_ulit \
@@ -1630,23 +1664,41 @@ PRODUCT_PACKAGES += \
     libispcameraca \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
+    libkmsetkey \
+    libksensor \
     libminiui \
-    libmml \
+    libminizip \
+    libmipc \
+    libmmagent \
     libmmprofile \
     libmnetlink_v104 \
+    libmnl_mtk \
     libmp3dec_mtk \
     libmsbc_mtk \
+    libmtk-fusion-ril-prop-vsim \
+    libmtk-ril \
     libmtk_bsg \
+    libmtk_mali_user \
     libmtkares \
+    libmtkcam_3rdparty.thread \
+    libmtkcam_pipelinepolicy-aov \
+    libmtkconfig \
+    libmtkconfigutils \
     libmtkcutils \
     libmtkhardware_legacy \
+    libmtkisp_metadata \
     libmtklimiter_vendor \
+    libmtkmipc-ril \
+    libmtknetcap \
     libmtknetutils \
     libmtkproperty \
     libmtkrillog \
+    libmtkrilutils \
     libmtkshifter_vendor \
     libmtkspparser \
     libmtksysutils \
+    libmtktinyxml \
+    libmtkutils \
     libmvpu_cic_ci_compiler \
     libmvpu_clc_cl_compiler \
     libmvpu_clc_mvpu_debuginfo \
@@ -1664,9 +1716,12 @@ PRODUCT_PACKAGES += \
     libmvpuop_mtk_nn \
     libneuroeara \
     libneuron_graph_delegate.mtk \
+    libneuron_platform \
     libneuropilot_hal_utils \
     libnir_neon_driver_ndk.mtk.vndk \
+    libnotifyaudiohal \
     libnpagent \
+    libnpagent_server \
     libnvram \
     libnvram_sec \
     libnwk_opt_halwrap_vendor \
@@ -1679,14 +1734,16 @@ PRODUCT_PACKAGES += \
     libpnpmgr \
     libpower_timer \
     libpowerhal \
-    libpqframework \
+    libratconfig \
     librgbwlightsensor \
+    librilfusion \
     librpc \
     librt_extamp_intf \
     libscltm \
     libsimaka \
     libsimlock \
     libsimmelock \
+    libsl_fp_impl \
     libspeech_enh_lib \
     libspeechparser_vendor \
     libssl-md \
@@ -1697,22 +1754,37 @@ PRODUCT_PACKAGES += \
     libtflite_mtk \
     libthha \
     libtlcWidevineModularDrm \
+    libtneclient \
+    libtrancamJsonConvertor \
+    libtrancam_filelockmgr \
+    libtranlog \
     libtranslator_mapi_v3.0 \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
+    libtranssion_forkexecwrap \
+    libtrm \
     libudf \
     liburee_meta_drmkeyinstall \
     libvcodec_oal \
     libvcodecdrv_header_stub \
+    libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
     libverno \
+    libvia-ril \
     libviagpsrpc \
+    libviamipc-ril \
+    libvideofilmeffect \
+    libvideofilter_cl_64 \
     libvow_ap_test_aa \
     libvow_ap_test_dd \
     libvow_ap_test_ha \
     libvow_ap_test_hh \
     libvow_ap_test_nn \
+    libvpu \
     libvpu5 \
+    libwifi-hal-mtk \
+    libwifitest \
     libwo \
+    libwpfa \
     libwvhidl \
     libwvdrmengine \
     meta_wifi_data \
@@ -1728,9 +1800,26 @@ PRODUCT_PACKAGES += \
     hi3231q_mipi_raw_IdxMgr \
     lib3a.ae.core \
     lib3a.ae \
+    lib3a.ae.stat \
+    lib3a.af.assist \
+    lib3a.af.assist.utils \
+    lib3a.af.core \
+    lib3a.af \
     lib3a.aishutter.models \
+    lib3a.alsflicker \
     lib3a.awb.core \
+    lib3a.ccudrv \
+    lib3a.ccuif \
+    lib3a.custom.ae \
+    lib3a.dce \
+    lib3a.flash \
+    lib3a.flicker \
+    lib3a.gma \
+    lib3a.lce \
     lib3a.log \
+    lib3a.n3d3a \
+    lib3a.sensors.color \
+    lib3a.sensors.flicker \
     libCamera_fakeserialyuv_E2EHDR_Preview \
     libCamera_fakeserialyuv_E2EHDR_Video \
     libCamera_fakeserialyuv_Face_Capture \
@@ -1838,270 +1927,6 @@ PRODUCT_PACKAGES += \
     libCamera_s5khm6sxmipiraw_Scene_Capture \
     libCamera_s5khm6sxmipiraw_Scene_Capture_4cell \
     libCamera_s5khm6sxmipiraw_Scene_Preview \
-    libaal_cust_func \
-    libaalservice \
-    libaiselector \
-    libcam.hal3a.log \
-    libcam.halsensor.hwintegration \
-    libcamalgo.platform2 \
-    libcameracustom.lens \
-    libcameracustom \
-    libdpframework \
-    libgpudataproducer \
-    libmtk_drvb \
-    libmtkcam.atmseventmgr \
-    libmtkcam.eventcallback \
-    libmtkcam_debugutils \
-    libmtkcam_metadata \
-    libmtkcam_modulehelper \
-    libmtkcam_stdutils \
-    libmtkcam_sysutils \
-    libmtkcam_tuning_utils \
-    libmtkcam_ulog \
-    libneuralnetworks_sl_driver_mtk_prebuilt \
-    libneuron_adapter_mgvi \
-    libnir_neon_driver \
-    libpq_cust_base \
-    libpq_prot \
-    libpqparamparser \
-    pblcgc02m1macro_mipi_raw_IdxMgr \
-    pblcgc02m1macro_mipi_raw_tuning \
-    pblcgc02m3macro_mipi_raw_IdxMgr \
-    pblcgc02m3macro_mipi_raw_tuning \
-    pblcgc32e1_mipi_raw_IdxMgr \
-    pblcgc32e1_mipi_raw_tuning \
-    pblchi3231q_mipi_raw_IdxMgr \
-    pblcs5khm6sx_mipi_raw_IdxMgr \
-    pblcs5khm6sx_mipi_raw_tuning \
-    pbrogc02m1macro_mipi_raw_IdxMgr \
-    pbrogc02m1macro_mipi_raw_tuning \
-    pbrogc02m3macro_mipi_raw_IdxMgr \
-    pbrogc02m3macro_mipi_raw_tuning \
-    pbrogc32e1_mipi_raw_IdxMgr \
-    pbrogc32e1_mipi_raw_tuning \
-    pbrohi3231q_mipi_raw_IdxMgr \
-    pbros5khm6sx_mipi_raw_IdxMgr \
-    pbros5khm6sx_mipi_raw_tuning \
-    s5khm6sx_mipi_raw_IdxMgr \
-    s5khm6sx_mipi_raw_tuning \
-    nfc_nci.st21nfc.st \
-    libaudiopreprocessing_mtk \
-    vendor.mediatek.hardware.apmonitor@2.0 \
-    vendor.mediatek.hardware.apuware.utils@2.0 \
-    vendor.mediatek.hardware.audio@6.1 \
-    vendor.mediatek.hardware.audio@7.1 \
-    vendor.mediatek.hardware.camera.atms@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.1 \
-    vendor.mediatek.hardware.keymaster_attestation@1.0 \
-    vendor.mediatek.hardware.keymaster_attestation@1.1 \
-    vendor.mediatek.hardware.mdmonitor@1.0 \
-    vendor.mediatek.hardware.mmagent@1.0 \
-    vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mms@1.0 \
-    vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.mms@1.2 \
-    vendor.mediatek.hardware.mms@1.3 \
-    vendor.mediatek.hardware.mms@1.4 \
-    vendor.mediatek.hardware.mms@1.5 \
-    vendor.mediatek.hardware.mms@1.6 \
-    vendor.mediatek.hardware.neuropilot.agent@1.0 \
-    vendor.mediatek.hardware.neuropilot.agent@1.1 \
-    vendor.mediatek.hardware.neuropilot.agent@1.2 \
-    vendor.mediatek.hardware.nvram@1.0 \
-    vendor.mediatek.hardware.nvram@1.1 \
-    vendor.mediatek.hardware.nwk_opt@1.0 \
-    vendor.mediatek.hardware.power@1.1 \
-    vendor.mediatek.hardware.power@2.0 \
-    vendor.mediatek.hardware.pq@2.0 \
-    vendor.mediatek.hardware.pq@2.1 \
-    vendor.mediatek.hardware.pq@2.10 \
-    vendor.mediatek.hardware.pq@2.11 \
-    vendor.mediatek.hardware.pq@2.12 \
-    vendor.mediatek.hardware.pq@2.13 \
-    vendor.mediatek.hardware.pq@2.14 \
-    vendor.mediatek.hardware.pq@2.15 \
-    vendor.mediatek.hardware.pq@2.2 \
-    vendor.mediatek.hardware.pq@2.3 \
-    vendor.mediatek.hardware.pq@2.4 \
-    vendor.mediatek.hardware.pq@2.5 \
-    vendor.mediatek.hardware.pq@2.6 \
-    vendor.mediatek.hardware.pq@2.7 \
-    vendor.mediatek.hardware.pq@2.8 \
-    vendor.mediatek.hardware.pq@2.9 \
-    vendor.mediatek.hardware.videotelephony@1.0 \
-    vendor.transsion.hardware.trancam.trancamserver@1.0 \
-    libHEVCdec_sa.ca7.android \
-    libMtkOmxAdpcmDec \
-    libMtkOmxAlacDec \
-    libMtkOmxApeDec \
-    libMtkOmxGsmDec \
-    libMtkOmxMp3Dec \
-    libh264dec_customize \
-    libh264dec_sa.ca7 \
-    libh264dec_sd.ca7 \
-    libh264dec_se.ca7 \
-    libh264enc_sa.ca7 \
-    libmp4enc_sa.ca7 \
-    libmp4enc_xa.ca7 \
-    librcs_interface \
-    librcs_volte_core \
-    libstagefright_soft_aacdec \
-    libstagefright_soft_aacenc \
-    libstagefright_soft_amrdec \
-    libstagefright_soft_amrnbenc \
-    libstagefright_soft_amrwbenc \
-    libstagefright_soft_avcdec \
-    libstagefright_soft_avcenc \
-    libstagefright_soft_flacdec \
-    libstagefright_soft_flacenc \
-    libstagefright_soft_g711dec \
-    libstagefright_soft_gsmdec \
-    libstagefright_soft_hevcdec \
-    libstagefright_soft_mp3dec \
-    libstagefright_soft_mpeg2dec \
-    libstagefright_soft_mpeg4dec \
-    libstagefright_soft_mpeg4enc \
-    libstagefright_soft_opusdec \
-    libstagefright_soft_rawdec \
-    libstagefright_soft_vorbisdec \
-    libstagefright_soft_vpxdec \
-    libstagefright_soft_vpxenc \
-    libvcodec_utility_plat.mt6789 \
-    libvolte_core_shr \
-    libvolte_xdmc_shr \
-    libvp8dec_sa.ca7 \
-    libvp8enc_sa.ca7 \
-    libvp9dec_sa.ca7 \
-    libvpud_vcodec \
-    libvcodec_utility \
-    libvcodec_utility_v3a \
-    libvcodecdrv \
-    libvcodecdrv_v3a \
-    libvpudv3a_vcodec \
-    vendor.mediatek.hardware.rcs@2.0 \
-    APUWareApusysServer \
-    APUWareHmpServer \
-    APUWareUtilsServer \
-    android.hardware.gnss-impl-mediatek \
-    android.hardware.gnss@2.1-impl-mediatek \
-    android.hardware.sensors@2.X-subhal-mediatek \
-    fingerprint.silead.default \
-    gf_fingerprint.default \
-    hwcomposer.mtk_common \
-    hwcomposer.mtk_fold \
-    android.hardware.camera.provider@2.6-impl-mediatek \
-    vendor.mediatek.hardware.camera.ccap@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.1-impl \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
-    sensors.elliptic \
-    sensors.mediatek.V2.0 \
-    lbs_hidl_service-impl \
-    libFy-3A-Core \
-    libFy-3A-Param \
-    libTranExtImgThread \
-    libTranVideoFilter \
-    libTranVideoLuminousEffects \
-    libTranfacFunction \
-    libVkLayer_mtk_rt_sdk \
-    lib_eara_io_scndet \
-    lib_eara_io_service \
-    lib_eara_io_systracer \
-    lib_eara_io_timer \
-    lib_eara_io_util \
-    libaacvibrator \
-    libaibld \
-    libaipe_bokeh \
-    libanc_hdr \
-    libanc_hdr_adapter_gc32e1_17201856_front_g97 \
-    libanc_hdr_adapter_s5khm6sx_17201842_back_g97 \
-    libancbase \
-    libancbase_848 \
-    libc++_shared \
-    libcam.seninfn3d \
-    libcam3_tranelapsedtime \
-    libcam3_tranpriorityctrl \
-    libcamalgo.3dnr \
-    libcamalgo.dngop \
-    libcamalgo.eis \
-    libcamalgo.fdft \
-    libcamalgo.fsc \
-    libcamalgo.gyro \
-    libcamalgo.lmv \
-    libcamalgo.n3d \
-    libcamalgo.nr \
-    libcamalgo.platform \
-    libcamalgo.warp \
-    libcomposer_ext \
-    libfft_vendor \
-    libforkexecwrap \
-    libgf_hal \
-    libgwsd-ril \
-    libgwsdv2-ril \
-    libgwsdv3-ril \
-    libheichal \
-    libhfmanager \
-    libhfmanagerwrapper \
-    libhwm \
-    libifcutils_mtk \
-    libimagebuffer_wrapper \
-    libkmsetkey \
-    libksensor \
-    libminizip \
-    libmipc \
-    libmmagent \
-    libmnl_mtk \
-    libmtk-fusion-ril-prop-vsim \
-    libmtk-ril \
-    libmtkcam_3rdparty.thread \
-    libmtkcam_pipelinepolicy-aov \
-    libmtkconfig \
-    libmtkconfigutils \
-    libmtkisp_metadata \
-    libmtkmipc-ril \
-    libmtknetcap \
-    libmtkrilutils \
-    libmtktinyxml \
-    libmtkutils \
-    libneuron_platform \
-    libnotifyaudiohal \
-    libnpagent_server \
-    libratconfig \
-    librilfusion \
-    libsl_fp_impl \
-    libtneclient \
-    libtrancamJsonConvertor \
-    libtrancam_filelockmgr \
-    libtranlog \
-    libtranssion_forkexecwrap \
-    libtrm \
-    libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
-    libvia-ril \
-    libviamipc-ril \
-    libvideofilmeffect \
-    libvideofilter_cl_64 \
-    libvpu \
-    libwifi-hal-mtk \
-    libwifitest \
-    libwpfa \
-    lib3a.ae.stat \
-    lib3a.af.assist \
-    lib3a.af.assist.utils \
-    lib3a.af.core \
-    lib3a.af \
-    lib3a.alsflicker \
-    lib3a.ccudrv \
-    lib3a.ccuif \
-    lib3a.custom.ae \
-    lib3a.dce \
-    lib3a.flash \
-    lib3a.flicker \
-    lib3a.gma \
-    lib3a.lce \
-    lib3a.n3d3a \
-    lib3a.sensors.color \
-    lib3a.sensors.flicker \
     libDR \
     libGCore4Cell \
     libImageEval \
@@ -2144,6 +1969,8 @@ PRODUCT_PACKAGES += \
     libWaterMarkProc \
     libaaa_ltm \
     libaaa_ltmx \
+    libaal_cust_func \
+    libaalservice \
     libacdk \
     libaiawb_moon \
     libaiawb_p1ggm \
@@ -2164,6 +1991,7 @@ PRODUCT_PACKAGES += \
     libcam.chdr \
     libcam.feature_utils \
     libcam.hal3a.cctsvr \
+    libcam.hal3a.log \
     libcam.hal3a.v3.ae \
     libcam.hal3a.v3.ai3a \
     libcam.hal3a.v3.awb \
@@ -2178,6 +2006,7 @@ PRODUCT_PACKAGES += \
     libcam.halisp.buf \
     libcam.halisp.common \
     libcam.halisp \
+    libcam.halsensor.hwintegration \
     libcam.halsensor \
     libcam.iopipe \
     libcam.isptuning \
@@ -2188,6 +2017,7 @@ PRODUCT_PACKAGES += \
     libcam3atms_profiles \
     libcamalgo.ispfeature \
     libcamalgo.lsc \
+    libcamalgo.platform2 \
     libcamalgo.rotate \
     libcamalgo.vsf \
     libcamdrv_isp \
@@ -2203,7 +2033,9 @@ PRODUCT_PACKAGES += \
     libcameracustom.camera.sensors \
     libcameracustom.camera_exif \
     libcameracustom.flashlight \
+    libcameracustom.lens \
     libcameracustom.plugin \
+    libcameracustom \
     libcolorenhance_64 \
     libcolorlevel \
     libdenoise \
@@ -2231,6 +2063,9 @@ PRODUCT_PACKAGES += \
     libmorpho_video_stabilizer \
     libmpbase \
     libmsnr \
+    libmtk_drvb \
+    libmtkcam.atmseventmgr \
+    libmtkcam.eventcallback \
     libmtkcam.featurepipe.capture \
     libmtkcam.featurepipe.depthmap \
     libmtkcam.featurepipe.streaming \
@@ -2242,6 +2077,7 @@ PRODUCT_PACKAGES += \
     libmtkcam_3rdparty \
     libmtkcam_calibration_convertor \
     libmtkcam_calibration_provider \
+    libmtkcam_debugutils \
     libmtkcam_device3_app \
     libmtkcam_device3_hal \
     libmtkcam_device3_hidl \
@@ -2254,18 +2090,19 @@ PRODUCT_PACKAGES += \
     libmtkcam_featurepolicy \
     libmtkcam_featureutils \
     libmtkcam_fwkutils \
-    libmtkcam_grallocutils \
     libmtkcam_hwnode \
     libmtkcam_hwutils \
     libmtkcam_imem \
     libmtkcam_imgbuf \
     libmtkcam_mapping_mgr \
+    libmtkcam_metadata \
     libmtkcam_metastore \
     libmtkcam_mfb \
     libmtkcam_modulefactory_aaa \
     libmtkcam_modulefactory_custom \
     libmtkcam_modulefactory_drv \
     libmtkcam_modulefactory_utils \
+    libmtkcam_modulehelper \
     libmtkcam_owe \
     libmtkcam_pipeline \
     libmtkcam_pipeline_fbm \
@@ -2283,10 +2120,18 @@ PRODUCT_PACKAGES += \
     libmtkcam_prerelease \
     libmtkcam_rsc \
     libmtkcam_scenariorecorder \
+    libmtkcam_stdutils \
     libmtkcam_streamutils \
     libmtkcam_synchelper \
+    libmtkcam_sysutils \
+    libmtkcam_tuning_utils \
+    libmtkcam_ulog \
+    libneuralnetworks_sl_driver_mtk_prebuilt \
+    libneuron_adapter_mgvi \
     libneuron_runtime.5 \
+    libnir_neon_driver \
     libportrait_repair_ppl3_ocl \
+    libpq_prot \
     libremosaic_wrapper \
     libremosaiclib \
     librmsclib1 \
@@ -2305,14 +2150,43 @@ PRODUCT_PACKAGES += \
     libttm_nightsight \
     libvainr_model \
     libyuvenhance \
+    pblcgc02m1macro_mipi_raw_IdxMgr \
+    pblcgc02m1macro_mipi_raw_tuning \
+    pblcgc02m3macro_mipi_raw_IdxMgr \
+    pblcgc02m3macro_mipi_raw_tuning \
+    pblcgc32e1_mipi_raw_IdxMgr \
+    pblcgc32e1_mipi_raw_tuning \
+    pblchi3231q_mipi_raw_IdxMgr \
+    pblcs5khm6sx_mipi_raw_IdxMgr \
+    pblcs5khm6sx_mipi_raw_tuning \
+    pbrogc02m1macro_mipi_raw_IdxMgr \
+    pbrogc02m1macro_mipi_raw_tuning \
+    pbrogc02m3macro_mipi_raw_IdxMgr \
+    pbrogc02m3macro_mipi_raw_tuning \
+    pbrogc32e1_mipi_raw_IdxMgr \
+    pbrogc32e1_mipi_raw_tuning \
+    pbrohi3231q_mipi_raw_IdxMgr \
+    pbros5khm6sx_mipi_raw_IdxMgr \
+    pbros5khm6sx_mipi_raw_tuning \
+    s5khm6sx_mipi_raw_IdxMgr \
+    s5khm6sx_mipi_raw_tuning \
     libmtkcam_streaminfo_plugin-p1stt \
+    nfc_nci.st21nfc.st \
     nwk_opt_imp \
+    libaudiopreprocessing_mtk \
     vendor.aac.hardware.richtap.vibrator-V1-ndk_platform \
+    vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.apusys@2.0 \
     vendor.mediatek.hardware.apuware.apusys@2.1 \
     vendor.mediatek.hardware.apuware.hmp@1.0 \
+    vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.atci@1.0 \
+    vendor.mediatek.hardware.audio@6.1 \
+    vendor.mediatek.hardware.audio@7.1 \
     vendor.mediatek.hardware.biometrics.fingerprint@2.1 \
+    vendor.mediatek.hardware.camera.atms@1.0 \
+    vendor.mediatek.hardware.camera.bgservice@1.0 \
+    vendor.mediatek.hardware.camera.bgservice@1.1 \
     vendor.mediatek.hardware.camera.ccap@1.0 \
     vendor.mediatek.hardware.camera.frhandler@1.0 \
     vendor.mediatek.hardware.camera.isphal@1.0 \
@@ -2321,7 +2195,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
     vendor.mediatek.hardware.clientapi@1.0 \
-    vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.dmc@1.0 \
     vendor.mediatek.hardware.dmc@1.1 \
     vendor.mediatek.hardware.dmc@1.2 \
@@ -2329,11 +2202,34 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.engineermode@1.1 \
     vendor.mediatek.hardware.engineermode@1.2 \
     vendor.mediatek.hardware.engineermode@1.3 \
+    vendor.mediatek.hardware.keymaster_attestation@1.0 \
+    vendor.mediatek.hardware.keymaster_attestation@1.1 \
+    vendor.mediatek.hardware.mdmonitor@1.0 \
+    vendor.mediatek.hardware.mmagent@1.0 \
+    vendor.mediatek.hardware.mmagent@1.1 \
+    vendor.mediatek.hardware.mms@1.0 \
+    vendor.mediatek.hardware.mms@1.1 \
+    vendor.mediatek.hardware.mms@1.2 \
+    vendor.mediatek.hardware.mms@1.3 \
+    vendor.mediatek.hardware.mms@1.4 \
+    vendor.mediatek.hardware.mms@1.5 \
+    vendor.mediatek.hardware.mms@1.6 \
+    vendor.mediatek.hardware.neuropilot.agent@1.0 \
+    vendor.mediatek.hardware.neuropilot.agent@1.1 \
+    vendor.mediatek.hardware.neuropilot.agent@1.2 \
+    vendor.mediatek.hardware.nvram@1.0 \
+    vendor.mediatek.hardware.nvram@1.1 \
+    vendor.mediatek.hardware.nwk_opt@1.0 \
     vendor.mediatek.hardware.paytrigger@1.0 \
+    vendor.mediatek.hardware.power@1.1 \
+    vendor.mediatek.hardware.power@2.0 \
+    vendor.mediatek.hardware.pq@2.0 \
     vendor.mediatek.hardware.tranHwInfo@1.0 \
+    vendor.mediatek.hardware.videotelephony@1.0 \
     vendor.silead.hardware.fingerprintext@1.0-adapter-helper \
     vendor.silead.hardware.fingerprintext@1.0 \
     vendor.transsion.hardware.security.hap@1.0 \
+    vendor.transsion.hardware.trancam.trancamserver@1.0 \
     vendor.transsion.hardware.trannet-V1-ndk_platform \
     vendor.transsion.hardware.transtorage.storage@1.0 \
     vendor.trustonic.tee.tui@1.0 \
@@ -2367,10 +2263,8 @@ PRODUCT_PACKAGES += \
     atcid \
     audiocmdservice_atci \
     autobt \
-    bip \
     bip_ap \
     bt_dump \
-    ccci_fsd \
     ccci_mdinit \
     ccci_rpcd \
     charon \
@@ -2390,18 +2284,14 @@ PRODUCT_PACKAGES += \
     gbe \
     get_ufs_error \
     getgameserver \
-    gsm0710muxd \
     android.hardware.drm@1.4-service.clearkey \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
-    android.hardware.media.c2@1.2-mediatek \
-    android.hardware.media.c2@1.2-mediatek-64b \
     android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.secure_element@1.2-service-mediatek \
     android.hardware.security.keymint-service.trustonic \
     android.hardware.thermal@2.0-service.mtk \
     android.hardware.vibrator-service.richtap \
-    android.hardware.graphics.allocator@4.0-service-mediatek.mt6789 \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \
@@ -2412,13 +2302,11 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.nvram@1.1-service \
     vendor.mediatek.hardware.nwk_opt@1.0-service \
     vendor.mediatek.hardware.paytrigger@1.0-service \
-    vendor.mediatek.hardware.pq@2.2-service \
     vendor.mediatek.hardware.tranHwInfo@1.0-service \
     vendor.silead.hardware.fingerprintext@1.0-service \
     vendor.transsion.hardware.security.hap@1.0-service \
     vendor.transsion.hardware.trancam.trancamserver@1.0-service \
     vendor.trustonic.tee@1.1-service \
-    init.insmod \
     init.spd_cpu_set \
     init.tran_mcf \
     iomanager \
@@ -2435,7 +2323,6 @@ PRODUCT_PACKAGES += \
     mt6660_calibration \
     dumpfaultd.mt6789 \
     jpegtool \
-    v3avpud.mt6789 \
     mtk_agpsd \
     mtk_pkm_service \
     mtk_plpath_utils_ota \
@@ -2446,7 +2333,6 @@ PRODUCT_PACKAGES += \
     nvram_daemon \
     paytrigger_test \
     pnpmgr \
-    rcs_volte_stack \
     rt5512_calibration \
     smartpa_nvtest \
     st_factorytests-vendor \
@@ -2458,213 +2344,15 @@ PRODUCT_PACKAGES += \
     thermal_intf \
     tran_tinymix \
     volte_clientapi_ua \
-    volte_imcb \
-    volte_imsm_93 \
-    volte_md_status \
-    volte_rcs_ua \
-    volte_stack \
-    volte_ua \
-    vpud \
-    wfca \
     wifi_dump \
     wmt_launcher \
     wmt_loader \
     xcap
 
 PRODUCT_PACKAGES += \
-    vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek \
-    vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek_mt6789 \
     vendor_bin_hw_camerahalserver \
     vendor_bin_dumpfaultd_mt6789 \
     vendor_bin_jpegtool \
-    vendor_bin_v3avpud \
-    vendor_bin_v3avpud_mt6789 \
-    vendor_lib_egl_libGLES_mali_so \
-    vendor_lib_hw_audio_primary_mt6789_so \
-    vendor_lib_hw_audio_r_submix_mt6789_so \
-    vendor_lib_hw_kmsetkey_default_so \
-    vendor_lib_hw_gatekeeper_trustonic_so \
-    vendor_lib_hw_gatekeeper_default_so \
-    vendor_lib_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
-    vendor_lib_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
-    vendor_lib_hw_gralloc_common_so \
-    vendor_lib_hw_vendor_mediatek_hardware_camera_atms@1_0-impl_so \
-    vendor_lib_hw_vendor_mediatek_hardware_camera_bgservice@1_1-impl_so \
-    vendor_lib_hw_vendor_mediatek_hardware_pq@2_15-impl_so \
-    vendor_lib_hw_vulkan_mali_so \
-    vendor_lib_arm_graphics-V1-ndk_platform_so \
-    vendor_lib_fake_serial_yuv_IdxMgr_so \
-    vendor_lib_fake_serial_yuv_tuning_so \
-    vendor_lib_gc02m1macro_mipi_raw_IdxMgr_so \
-    vendor_lib_gc02m1macro_mipi_raw_tuning_so \
-    vendor_lib_gc02m3macro_mipi_raw_IdxMgr_so \
-    vendor_lib_gc02m3macro_mipi_raw_tuning_so \
-    vendor_lib_gc32e1_mipi_raw_IdxMgr_so \
-    vendor_lib_gc32e1_mipi_raw_tuning_so \
-    vendor_lib_hi3231q_mipi_raw_IdxMgr_so \
-    vendor_lib_lib3a_ae_core_so \
-    vendor_lib_lib3a_ae_so \
-    vendor_lib_lib3a_aishutter_models_so \
-    vendor_lib_lib3a_awb_core_so \
-    vendor_lib_lib3a_log_so \
-    vendor_lib_libCamera_fakeserialyuv_E2EHDR_Preview_so \
-    vendor_lib_libCamera_fakeserialyuv_E2EHDR_Video_so \
-    vendor_lib_libCamera_fakeserialyuv_Face_Capture_so \
-    vendor_lib_libCamera_fakeserialyuv_Flash_Capture_so \
-    vendor_lib_libCamera_fakeserialyuv_HDR_Capture_so \
-    vendor_lib_libCamera_fakeserialyuv_HDR_Preview_so \
-    vendor_lib_libCamera_fakeserialyuv_HDR_Reconfig_Preview_so \
-    vendor_lib_libCamera_fakeserialyuv_HDR_Reconfig_Video_so \
-    vendor_lib_libCamera_fakeserialyuv_HDR_Video_so \
-    vendor_lib_libCamera_fakeserialyuv_N3D_Capture_so \
-    vendor_lib_libCamera_fakeserialyuv_N3D_Preview_so \
-    vendor_lib_libCamera_fakeserialyuv_N3D_Video_so \
-    vendor_lib_libCamera_fakeserialyuv_P1_YUV_so \
-    vendor_lib_libCamera_fakeserialyuv_Scene_Capture_so \
-    vendor_lib_libCamera_fakeserialyuv_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_fakeserialyuv_Scene_Preview_so \
-    vendor_lib_libCamera_fakeserialyuv_Scene_Preview_4k_so \
-    vendor_lib_libCamera_fakeserialyuv_Scene_Preview_ZSD_Flash_so \
-    vendor_lib_libCamera_fakeserialyuv_Video_1080_so \
-    vendor_lib_libCamera_fakeserialyuv_Video_4k_so \
-    vendor_lib_libCamera_gc02m1macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_gc02m1macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_E2EHDR_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_E2EHDR_Video_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Face_Capture_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_HDR_Capture_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_HDR_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_HDR_Reconfig_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_HDR_Reconfig_Video_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_HDR_Video_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_N3D_Capture_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_N3D_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_N3D_Video_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_P1_YUV_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Scene_Preview_4k_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Scene_Preview_ZSD_Flash_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Video_1080_so \
-    vendor_lib_libCamera_gc02m3macromipiraw_Video_4k_so \
-    vendor_lib_libCamera_gc32e1mipiraw_Face_Capture_so \
-    vendor_lib_libCamera_gc32e1mipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_gc32e1mipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pblcgc02m1macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pblcgc02m1macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_E2EHDR_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_E2EHDR_Video_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Face_Capture_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_HDR_Capture_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_HDR_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_HDR_Reconfig_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_HDR_Reconfig_Video_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_HDR_Video_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_N3D_Capture_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_N3D_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_N3D_Video_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_P1_YUV_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Scene_Preview_4k_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Scene_Preview_ZSD_Flash_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Video_1080_so \
-    vendor_lib_libCamera_pblcgc02m3macromipiraw_Video_4k_so \
-    vendor_lib_libCamera_pblcgc32e1mipiraw_Face_Capture_so \
-    vendor_lib_libCamera_pblcgc32e1mipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pblcgc32e1mipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pblcs5khm6sxmipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_pblcs5khm6sxmipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pblcs5khm6sxmipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_pblcs5khm6sxmipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pbrogc02m1macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pbrogc02m1macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_E2EHDR_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_E2EHDR_Video_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Face_Capture_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_HDR_Capture_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_HDR_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_HDR_Reconfig_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_HDR_Reconfig_Video_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_HDR_Video_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_N3D_Capture_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_N3D_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_N3D_Video_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_P1_YUV_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Scene_Preview_4k_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Scene_Preview_ZSD_Flash_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Video_1080_so \
-    vendor_lib_libCamera_pbrogc02m3macromipiraw_Video_4k_so \
-    vendor_lib_libCamera_pbrogc32e1mipiraw_Face_Capture_so \
-    vendor_lib_libCamera_pbrogc32e1mipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pbrogc32e1mipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_pbros5khm6sxmipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_pbros5khm6sxmipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_pbros5khm6sxmipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_pbros5khm6sxmipiraw_Scene_Preview_so \
-    vendor_lib_libCamera_s5khm6sxmipiraw_Flash_Capture_so \
-    vendor_lib_libCamera_s5khm6sxmipiraw_Scene_Capture_so \
-    vendor_lib_libCamera_s5khm6sxmipiraw_Scene_Capture_4cell_so \
-    vendor_lib_libCamera_s5khm6sxmipiraw_Scene_Preview_so \
-    vendor_lib_libaal_cust_func_so \
-    vendor_lib_libaalservice_so \
-    vendor_lib_libaiselector_so \
-    vendor_lib_libcam_hal3a_log_so \
-    vendor_lib_libcam_halsensor_hwintegration_so \
-    vendor_lib_libcamalgo_platform2_so \
-    vendor_lib_libcameracustom_lens_so \
-    vendor_lib_libcameracustom_so \
-    vendor_lib_libdpframework_so \
-    vendor_lib_libgpudataproducer_so \
-    vendor_lib_libmtk_drvb_so \
-    vendor_lib_libmtkcam_atmseventmgr_so \
-    vendor_lib_libmtkcam_eventcallback_so \
-    vendor_lib_libmtkcam_debugutils_so \
-    vendor_lib_libmtkcam_metadata_so \
-    vendor_lib_libmtkcam_modulehelper_so \
-    vendor_lib_libmtkcam_stdutils_so \
-    vendor_lib_libmtkcam_sysutils_so \
-    vendor_lib_libmtkcam_tuning_utils_so \
-    vendor_lib_libmtkcam_ulog_so \
-    vendor_lib_libneuralnetworks_sl_driver_mtk_prebuilt_so \
-    vendor_lib_libneuron_adapter_mgvi_so \
-    vendor_lib_libnir_neon_driver_so \
-    vendor_lib_libpq_cust_base_so \
-    vendor_lib_libpq_prot_so \
-    vendor_lib_libpqparamparser_so \
-    vendor_lib_libvcodec_utility_so \
-    vendor_lib_libvcodec_utility_v3a_so \
-    vendor_lib_libvcodecdrv_so \
-    vendor_lib_libvcodecdrv_v3a_so \
-    vendor_lib_libvpudv3a_vcodec_so \
-    vendor_lib_pblcgc02m1macro_mipi_raw_IdxMgr_so \
-    vendor_lib_pblcgc02m1macro_mipi_raw_tuning_so \
-    vendor_lib_pblcgc02m3macro_mipi_raw_IdxMgr_so \
-    vendor_lib_pblcgc02m3macro_mipi_raw_tuning_so \
-    vendor_lib_pblcgc32e1_mipi_raw_IdxMgr_so \
-    vendor_lib_pblcgc32e1_mipi_raw_tuning_so \
-    vendor_lib_pblchi3231q_mipi_raw_IdxMgr_so \
-    vendor_lib_pblcs5khm6sx_mipi_raw_IdxMgr_so \
-    vendor_lib_pblcs5khm6sx_mipi_raw_tuning_so \
-    vendor_lib_pbrogc02m1macro_mipi_raw_IdxMgr_so \
-    vendor_lib_pbrogc02m1macro_mipi_raw_tuning_so \
-    vendor_lib_pbrogc02m3macro_mipi_raw_IdxMgr_so \
-    vendor_lib_pbrogc02m3macro_mipi_raw_tuning_so \
-    vendor_lib_pbrogc32e1_mipi_raw_IdxMgr_so \
-    vendor_lib_pbrogc32e1_mipi_raw_tuning_so \
-    vendor_lib_pbrohi3231q_mipi_raw_IdxMgr_so \
-    vendor_lib_pbros5khm6sx_mipi_raw_IdxMgr_so \
-    vendor_lib_pbros5khm6sx_mipi_raw_tuning_so \
-    vendor_lib_s5khm6sx_mipi_raw_IdxMgr_so \
-    vendor_lib_s5khm6sx_mipi_raw_tuning_so \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_audio_primary_mt6789_so \
     vendor_lib64_hw_audio_r_submix_mt6789_so \
@@ -2672,16 +2360,12 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_gatekeeper_trustonic_so \
     vendor_lib64_hw_gatekeeper_default_so \
     vendor_lib64_hw_android_hardware_camera_provider@2_6-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \
-    vendor_lib64_hw_android_hardware_graphics_mapper@4_0-impl-mediatek_so \
-    vendor_lib64_hw_gralloc_common_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_atms@1_0-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_bgservice@1_1-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_ccap@1_0-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_isphal@1_0-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_isphal@1_1-impl_so \
     vendor_lib64_hw_vendor_mediatek_hardware_camera_lomoeffect@1_0-impl_so \
-    vendor_lib64_hw_vendor_mediatek_hardware_pq@2_15-impl_so \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_hw_sensors_mt6789_so \
     vendor_lib64_arm_graphics-V1-ndk_platform_so \
@@ -2876,7 +2560,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libaibc_tuning_p3_so \
     vendor_lib64_libaibc_tuning_p4_so \
     vendor_lib64_libaidepth_tuning_so \
-    vendor_lib64_libaiselector_so \
     vendor_lib64_libamipengine_so \
     vendor_lib64_libarcsoft_high_dynamic_range_so \
     vendor_lib64_libarcsoft_low_light_hdr_so \
@@ -2938,7 +2621,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libdenoise_so \
     vendor_lib64_libdip_drv_so \
     vendor_lib64_libdip_postproc_so \
-    vendor_lib64_libdpframework_so \
     vendor_lib64_libeffect_hal_so \
     vendor_lib64_libeffecthal_base_so \
     vendor_lib64_libeyedetector_so \
@@ -2951,7 +2633,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libfeature_lmv_so \
     vendor_lib64_libfeature_rss_so \
     vendor_lib64_libfeatureiodrv_mem_so \
-    vendor_lib64_libgpudataproducer_so \
     vendor_lib64_libimageio_so \
     vendor_lib64_libimageio_plat_drv_so \
     vendor_lib64_libimageio_plat_pipe_so \
@@ -2989,7 +2670,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libmtkcam_featurepolicy_so \
     vendor_lib64_libmtkcam_featureutils_so \
     vendor_lib64_libmtkcam_fwkutils_so \
-    vendor_lib64_libmtkcam_grallocutils_so \
     vendor_lib64_libmtkcam_hwnode_so \
     vendor_lib64_libmtkcam_hwutils_so \
     vendor_lib64_libmtkcam_imem_so \
@@ -3031,9 +2711,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libneuron_runtime_5_so \
     vendor_lib64_libnir_neon_driver_so \
     vendor_lib64_libportrait_repair_ppl3_ocl_so \
-    vendor_lib64_libpq_cust_base_so \
     vendor_lib64_libpq_prot_so \
-    vendor_lib64_libpqparamparser_so \
     vendor_lib64_libremosaic_wrapper_so \
     vendor_lib64_libremosaiclib_so \
     vendor_lib64_librmsclib1_so \
@@ -3074,10 +2752,118 @@ PRODUCT_PACKAGES += \
     vendor_lib64_s5khm6sx_mipi_raw_tuning_so \
     vendor_lib64_mtkcam_libmtkcam_streaminfo_plugin-p1stt_so
 
-
 PRODUCT_COPY_FILES += \
-    vendor/tecno/kj7/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml
+    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
+    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.4-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.4-service.rc \
+    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek-64b.rc \
+    vendor/tecno/kj7/proprietary/vendor/etc/init/v3avpud-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud-64b.rc \
+    vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc
 
 PRODUCT_PACKAGES += \
-    ImsService \
-    MtkGbaService
+    android.frameworks.sensorservice-V1-ndk-hot60 \
+    android.hardware.common-V2-ndk-hot60 \
+    android.hardware.common.fmq-V1-ndk-hot60 \
+    android.hardware.drm.common-V1-ndk-hot60 \
+    android.hardware.graphics.allocator-V2-ndk-hot60 \
+    android.hardware.graphics.allocator@2.0-hot60 \
+    android.hardware.graphics.allocator@3.0-hot60 \
+    android.hardware.graphics.allocator@4.0-hot60 \
+    android.hardware.graphics.common-V6-ndk-hot60 \
+    android.hardware.graphics.common@1.0-hot60 \
+    android.hardware.graphics.common@1.1-hot60 \
+    android.hardware.graphics.common@1.2-hot60 \
+    android.hardware.graphics.composer3-V4-ndk-hot60 \
+    android.hardware.graphics.mapper@2.0-hot60 \
+    android.hardware.graphics.mapper@2.1-hot60 \
+    android.hardware.graphics.mapper@3.0-hot60 \
+    android.hardware.graphics.mapper@4.0-hot60 \
+    android.hardware.sensors-V2-ndk-hot60 \
+    android.hardware.sensors-V3-ndk-hot60 \
+    android.hidl.memory.token@1.0-hot60 \
+    android.hidl.memory@1.0-hot60 \
+    android.system.suspend-V1-ndk-hot60 \
+    arm.graphics-V5-ndk \
+    hwcomposer.mtk_common \
+    android.hardware.graphics.allocator-V2-mediatek \
+    mapper.mediatek \
+    vendor.mediatek.hardware.pq_aidl-impl \
+    libaal_sec \
+    libaegis_clientv \
+    libcamalgo.hdr2sdr \
+    libcodec2-hot60 \
+    libcodec2_aidl-hot60 \
+    libcodec2_fsr \
+    libcodec2_hal_common-hot60 \
+    libcodec2_hidl@1.0-hot60 \
+    libcodec2_hidl@1.1-hot60 \
+    libcodec2_hidl@1.2-hot60 \
+    libcodec2_hidl_plugin-hot60 \
+    libcodec2_mtk_c2store \
+    libcodec2_mtk_vdec \
+    libcodec2_mtk_venc \
+    libcodec2_soft_common-hot60 \
+    libcodec2_vndk-hot60 \
+    libcodec2_vpp_AIMEMC_plugin \
+    libcodec2_vpp_AISR_plugin \
+    libcodec2_vpp_fa_plugin \
+    libcodec2_vpp_ft_plugin \
+    libcodec2_vpp_mi_plugin \
+    libcodec2_vpp_qt_plugin \
+    libcodec2_vpp_roi_plugin \
+    libcodec2_vpp_rs_plugin \
+    libcodec2_vpp_rs_tran_shju_plugin \
+    libcomposer_ext \
+    libfgauge_gm30 \
+    libformatter-hot60 \
+    libged \
+    libgpud \
+    libgralloc_extra \
+    libgralloc_metadata \
+    libgralloctypes-hot60 \
+    libgralloctypes_mtk \
+    libgrallocusage-hot60 \
+    libgz_uree \
+    libmml \
+    libpq_sec \
+    libpqframework \
+    libpqhdrmetaparser \
+    libpqsharememory \
+    libpqtuning \
+    libpqxmlflagparser \
+    libpqxmlparser \
+    libsdrparser \
+    libsilkybrightnesscore \
+    libsr_lut \
+    libtinyxml2-hot60 \
+    libaiselector \
+    libdpframework \
+    libmtkcam_grallocutils \
+    libpqparamparser \
+    libvcodec_utility_v3a \
+    libvcodecdrv_v3a \
+    libvpudv3a_vcodec \
+    vendor.mediatek.hardware.composer_ext-V1-ndk \
+    vendor.mediatek.hardware.composer_ext@1.0 \
+    vendor.mediatek.hardware.graphics-V1-ndk \
+    vendor.mediatek.hardware.mmagent-V1-ndk \
+    vendor.mediatek.hardware.mmlpq-V3-ndk \
+    vendor.mediatek.hardware.pq_aidl-V8-ndk \
+    vendor.transsion.hardware.aegis-V1-ndk \
+    android.hardware.graphics.composer@3.4-service \
+    android.hardware.media.c2-mediatek-64b \
+    android.hardware.graphics.allocator-V2-service-mediatek.mt6789 \
+    vendor.mediatek.hardware.pq_aidl-service \
+    v3avpud-64b.mt6789
+
+PRODUCT_PACKAGES += \
+    vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek \
+    vendor_bin_v3avpud-64b \
+    vendor_lib64_hw_android_hardware_graphics_allocator-V2-mediatek_so \
+    vendor_lib64_hw_mapper_mediatek_so \
+    vendor_lib64_libaiselector_so \
+    vendor_lib64_libdpframework_so \
+    vendor_lib64_libmtkcam_grallocutils_so \
+    vendor_lib64_libpqparamparser_so \
+    vendor_lib64_libvcodec_utility_v3a_so \
+    vendor_lib64_libvcodecdrv_v3a_so \
+    vendor_lib64_libvpudv3a_vcodec_so
