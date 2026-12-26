@@ -2754,28 +2754,28 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc
 
 PRODUCT_PACKAGES += \
-    android.frameworks.sensorservice-V1-ndk-hot60 \
-    android.hardware.common-V2-ndk-hot60 \
-    android.hardware.common.fmq-V1-ndk-hot60 \
-    android.hardware.drm.common-V1-ndk-hot60 \
-    android.hardware.graphics.allocator-V2-ndk-hot60 \
-    android.hardware.graphics.allocator@2.0-hot60 \
-    android.hardware.graphics.allocator@3.0-hot60 \
-    android.hardware.graphics.allocator@4.0-hot60 \
-    android.hardware.graphics.common-V6-ndk-hot60 \
-    android.hardware.graphics.common@1.0-hot60 \
-    android.hardware.graphics.common@1.1-hot60 \
-    android.hardware.graphics.common@1.2-hot60 \
-    android.hardware.graphics.composer3-V4-ndk-hot60 \
-    android.hardware.graphics.mapper@2.0-hot60 \
-    android.hardware.graphics.mapper@2.1-hot60 \
-    android.hardware.graphics.mapper@3.0-hot60 \
-    android.hardware.graphics.mapper@4.0-hot60 \
-    android.hardware.sensors-V2-ndk-hot60 \
-    android.hardware.sensors-V3-ndk-hot60 \
-    android.hidl.memory.token@1.0-hot60 \
-    android.hidl.memory@1.0-hot60 \
-    android.system.suspend-V1-ndk-hot60 \
+    android.frameworks.sensorservice-V1-ndk-v35 \
+    android.hardware.common-V2-ndk-v35 \
+    android.hardware.common.fmq-V1-ndk-v35 \
+    android.hardware.drm.common-V1-ndk-v35 \
+    android.hardware.graphics.allocator-V2-ndk-v35 \
+    android.hardware.graphics.allocator@2.0-v35 \
+    android.hardware.graphics.allocator@3.0-v35 \
+    android.hardware.graphics.allocator@4.0-v35 \
+    android.hardware.graphics.common-V6-ndk-v35 \
+    android.hardware.graphics.common@1.0-v35 \
+    android.hardware.graphics.common@1.1-v35 \
+    android.hardware.graphics.common@1.2-v35 \
+    android.hardware.graphics.composer3-V4-ndk-v35 \
+    android.hardware.graphics.mapper@2.0-v35 \
+    android.hardware.graphics.mapper@2.1-v35 \
+    android.hardware.graphics.mapper@3.0-v35 \
+    android.hardware.graphics.mapper@4.0-v35 \
+    android.hardware.sensors-V2-ndk-v35 \
+    android.hardware.sensors-V3-ndk-v35 \
+    android.hidl.memory.token@1.0-v35 \
+    android.hidl.memory@1.0-v35 \
+    android.system.suspend-V1-ndk-v35 \
     arm.graphics-V5-ndk \
     libGLES_mali \
     hwcomposer.mtk_common \
@@ -2786,19 +2786,19 @@ PRODUCT_PACKAGES += \
     libaal_sec \
     libaegis_clientv \
     libcamalgo.hdr2sdr \
-    libcodec2-hot60 \
-    libcodec2_aidl-hot60 \
+    libcodec2-v35 \
+    libcodec2_aidl-v35 \
     libcodec2_fsr \
-    libcodec2_hal_common-hot60 \
-    libcodec2_hidl@1.0-hot60 \
-    libcodec2_hidl@1.1-hot60 \
-    libcodec2_hidl@1.2-hot60 \
-    libcodec2_hidl_plugin-hot60 \
+    libcodec2_hal_common-v35 \
+    libcodec2_hidl@1.0-v35 \
+    libcodec2_hidl@1.1-v35 \
+    libcodec2_hidl@1.2-v35 \
+    libcodec2_hidl_plugin-v35 \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_soft_common-hot60 \
-    libcodec2_vndk-hot60 \
+    libcodec2_soft_common-v35 \
+    libcodec2_vndk-v35 \
     libcodec2_vpp_AIMEMC_plugin \
     libcodec2_vpp_AISR_plugin \
     libcodec2_vpp_fa_plugin \
@@ -2810,14 +2810,14 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_tran_shju_plugin \
     libcomposer_ext \
     libfgauge_gm30 \
-    libformatter-hot60 \
+    libformatter-v35 \
     libged \
     libgpud \
     libgralloc_extra \
     libgralloc_metadata \
-    libgralloctypes-hot60 \
+    libgralloctypes-v35 \
     libgralloctypes_mtk \
-    libgrallocusage-hot60 \
+    libgrallocusage-v35 \
     libgz_uree \
     libmml \
     libmtk_mali_user \
@@ -2831,7 +2831,7 @@ PRODUCT_PACKAGES += \
     libsdrparser \
     libsilkybrightnesscore \
     libsr_lut \
-    libtinyxml2-hot60 \
+    libtinyxml2-v35 \
     libaiselector \
     libdpframework \
     libmtkcam_grallocutils \

@@ -34,7 +34,7 @@ cc_prebuilt_library_shared {
                 "vendor.mediatek.hardware.apuware.apusys@2.0",
                 "vendor.mediatek.hardware.apuware.apusys@2.1",
                 "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -66,7 +66,7 @@ cc_prebuilt_library_shared {
                 "libhidlmemory",
                 "vendor.mediatek.hardware.apuware.hmp@1.0",
                 "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -102,7 +102,7 @@ cc_prebuilt_library_shared {
                 "libnativewindow",
                 "vendor.mediatek.hardware.apuware.utils@2.0",
                 "libhidlmemory",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "android.hidl.allocator@1.0",
                 "libc++",
                 "libc",
@@ -1021,7 +1021,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.camera.device@3.2",
                 "android.hardware.camera.device@3.3",
                 "android.hardware.camera.device@3.4",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "libmtkcam_stdutils",
                 "libc++",
                 "libc",
@@ -1056,9 +1056,9 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidltransport",
                 "vendor.mediatek.hardware.camera.isphal@1.0",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
                 "libmtkcam_ulog",
                 "libmtkcam_sysutils",
                 "libmtkcam_stdutils",
@@ -1104,10 +1104,10 @@ cc_prebuilt_library_shared {
                 "libhidltransport",
                 "vendor.mediatek.hardware.camera.isphal@1.0",
                 "vendor.mediatek.hardware.camera.isphal@1.1",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
                 "libmtkcam_ulog",
                 "libmtkcam_sysutils",
                 "libmtkcam_stdutils",
@@ -1151,7 +1151,7 @@ cc_prebuilt_library_shared {
                 "vendor.mediatek.hardware.camera.lomoeffect@1.0",
                 "android.hardware.camera.common@1.0",
                 "android.hardware.camera.device@3.2",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "libhidlmemory",
                 "libion",
                 "libion_mtk",
@@ -10260,14 +10260,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_soft_mtk_alacdec.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
+                "libcodec2-v35",
                 "libcodec2_mtk_c2store",
                 "libc++",
                 "libc",
@@ -10293,14 +10293,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_soft_mtk_apedec.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
+                "libcodec2-v35",
                 "libcodec2_mtk_c2store",
                 "libc++",
                 "libc",
@@ -10326,14 +10326,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_soft_mtk_imaadpcmdec.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
+                "libcodec2-v35",
                 "libcodec2_mtk_c2store",
                 "libadpcmdec_mtk",
                 "libmtk_drvb",
@@ -10361,14 +10361,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_soft_mtk_mp3dec.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
+                "libcodec2-v35",
                 "libcodec2_mtk_c2store",
                 "libmp3dec_mtk",
                 "libmtk_drvb",
@@ -10396,14 +10396,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_soft_mtk_msadpcmdec.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
+                "libcodec2-v35",
                 "libcodec2_mtk_c2store",
                 "libadpcmdec_mtk",
                 "libmtk_drvb",
@@ -10887,14 +10887,14 @@ cc_prebuilt_library_shared {
                 "libsync",
                 "libgpud",
                 "libhidlbase",
-                "libgralloctypes-hot60",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@2.1-hot60",
-                "android.hardware.graphics.mapper@3.0-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "libgralloctypes-v35",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@2.1-v35",
+                "android.hardware.graphics.mapper@3.0-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "vendor.mediatek.hardware.mms@1.5",
                 "libc++",
                 "libc",
@@ -14935,7 +14935,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.drm@1.2",
                 "android.hardware.drm@1.3",
                 "android.hardware.drm@1.4",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "libbase",
                 "libcrypto",
                 "libcutils",
@@ -24032,7 +24032,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_metadata",
                 "libmtkcam_modulehelper",
                 "libmtkcam_streamutils",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "libmtkcam_ulog",
                 "libaedv",
                 "libc++",
@@ -27625,8 +27625,8 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.camera.common@1.0",
                 "android.hardware.camera.device@3.2",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hidl.memory@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hidl.memory@1.0-v35",
                 "vendor.mediatek.hardware.camera.security@1.0",
                 "libhidlbase",
                 "liblog",
@@ -27656,8 +27656,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal@1.0.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
                 "libhidlbase",
                 "liblog",
                 "libutils-v32",
@@ -27686,8 +27686,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.mediatek.hardware.camera.isphal@1.1.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.2-v35",
                 "vendor.mediatek.hardware.camera.isphal@1.0",
                 "libhidlbase",
                 "liblog",
@@ -27719,8 +27719,8 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.camera.common@1.0",
                 "android.hardware.camera.device@3.2",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hidl.memory@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hidl.memory@1.0-v35",
                 "libhidlbase",
                 "liblog",
                 "libutils-v32",
@@ -30711,7 +30711,7 @@ cc_prebuilt_binary {
                 "libhidlmemory",
                 "libcutils",
                 "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0-hot60",
+                "android.hidl.memory@1.0-v35",
                 "vendor.trustonic.tee@1.0",
                 "vendor.trustonic.tee@1.1",
                 "vendor.trustonic.tee.tui@1.0",
@@ -34679,7 +34679,7 @@ install_symlink {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.frameworks.sensorservice-V1-ndk-hot60",
+    name: "android.frameworks.sensorservice-V1-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -34687,12 +34687,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.sensors-V3-ndk-hot60",
-                "android.hardware.common-V2-ndk-hot60",
+                "android.hardware.sensors-V3-ndk-v35",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -34706,7 +34706,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.common-V2-ndk-hot60",
+    name: "android.hardware.common-V2-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -34714,58 +34714,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.common-V2-ndk-hot60.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.common.fmq-V1-ndk-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk-hot60.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.drm.common-V1-ndk-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.drm.common-V1-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.common-V2-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -34782,7 +34731,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator-V2-ndk-hot60",
+    name: "android.hardware.common.fmq-V1-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -34790,12 +34739,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -34809,7 +34757,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@2.0-hot60",
+    name: "android.hardware.drm.common-V1-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -34817,105 +34765,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@3.0-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@3.0-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.allocator@4.0-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.common-V6-ndk-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.common-V6-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.drm.common-V1-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
                 "libc++",
                 "libc",
                 "libm",
@@ -34929,7 +34782,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.common@1.0-hot60",
+    name: "android.hardware.graphics.allocator-V2-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -34937,100 +34790,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.common@1.0-hot60.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.common@1.1-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.common@1.1-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.common@1.2-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.common@1.2-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.composer3-V4-ndk-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.composer3-V4-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.drm.common-V1-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35044,7 +34809,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@2.0-hot60",
+    name: "android.hardware.graphics.allocator@2.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35052,10 +34817,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.mapper@2.0-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0-v35.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -35073,7 +34839,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@2.1-hot60",
+    name: "android.hardware.graphics.allocator@3.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35081,12 +34847,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.mapper@2.1-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0-v35.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@3.0-v35",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -35104,7 +34871,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@3.0-hot60",
+    name: "android.hardware.graphics.allocator@4.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35112,12 +34879,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.mapper@3.0-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0-v35.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -35135,7 +34903,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.graphics.mapper@4.0-hot60",
+    name: "android.hardware.graphics.common-V6-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35143,43 +34911,11 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.mapper@4.0-hot60.so",
-            ],
-            shared_libs: [
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.sensors-V2-ndk-hot60",
-    owner: "tecno",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.sensors-V2-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.common-V6-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.common.fmq-V1-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35193,7 +34929,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.sensors-V3-ndk-hot60",
+    name: "android.hardware.graphics.common@1.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35201,12 +34937,100 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.sensors-V3-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.common@1.0-v35.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.common@1.1-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.common@1.1-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.common@1.2-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.common@1.2-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.composer3-V4-ndk-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.composer3-V4-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.common.fmq-V1-ndk-hot60",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.drm.common-V1-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35220,7 +35044,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hidl.memory.token@1.0-hot60",
+    name: "android.hardware.graphics.mapper@2.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35228,7 +35052,183 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hidl.memory.token@1.0-hot60.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.mapper@2.0-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.mapper@2.1-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.mapper@2.1-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.mapper@3.0-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.mapper@3.0-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.mapper@4.0-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.mapper@4.0-v35.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.sensors-V2-ndk-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.sensors-V2-ndk-v35.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.common.fmq-V1-ndk-v35",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.sensors-V3-ndk-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.sensors-V3-ndk-v35.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.common.fmq-V1-ndk-v35",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hidl.memory.token@1.0-v35",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hidl.memory.token@1.0-v35.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -35248,7 +35248,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hidl.memory@1.0-hot60",
+    name: "android.hidl.memory@1.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35256,7 +35256,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hidl.memory@1.0-hot60.so",
+                "proprietary/vendor/lib64/android.hidl.memory@1.0-v35.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -35276,7 +35276,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.system.suspend-V1-ndk-hot60",
+    name: "android.system.suspend-V1-ndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35284,7 +35284,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.system.suspend-V1-ndk-hot60.so",
+                "proprietary/vendor/lib64/android.system.suspend-V1-ndk-v35.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -35338,14 +35338,14 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libr54shim",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
                 "libbinder_ndk",
                 "liblog",
                 "libbase",
                 "libnativewindow",
                 "libutils",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "libgralloctypes-hot60",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "libgralloctypes-v35",
                 "libhidlbase",
                 "libgpu_aux",
                 "libion",
@@ -35386,16 +35386,16 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/hwcomposer.mtk_common.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@2.1-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "android.hardware.graphics.common@1.0-hot60",
-                "android.hardware.graphics.common@1.1-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.allocator@4.0-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.composer3-V4-ndk-hot60",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@2.1-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "android.hardware.graphics.common@1.0-v35",
+                "android.hardware.graphics.common@1.1-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.allocator@4.0-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.composer3-V4-ndk-v35",
                 "libaedv",
                 "libdrm",
                 "libcutils",
@@ -35406,12 +35406,12 @@ cc_prebuilt_library_shared {
                 "libladder",
                 "libcomposer_ext",
                 "libdmabufheap",
-                "libtinyxml2-hot60",
+                "libtinyxml2-v35",
                 "libdpframework",
                 "libged",
                 "libgralloc_extra",
-                "libgralloctypes-hot60",
-                "libgrallocusage-hot60",
+                "libgralloctypes-v35",
+                "libgrallocusage-v35",
                 "libhidlbase",
                 "libvndksupport",
                 "libpqparamparser",
@@ -35449,7 +35449,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "arm.graphics-V5-ndk",
                 "libhidlbase",
-                "libgralloctypes-hot60",
+                "libgralloctypes-v35",
                 "libdrm",
                 "libutils",
                 "libcutils",
@@ -35464,13 +35464,13 @@ cc_prebuilt_library_shared {
                 "libutilscallstack",
                 "vendor.mediatek.hardware.graphics-V1-ndk",
                 "libmtk_mali_user",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "liblog",
                 "libbase",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libbinder_ndk",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35499,8 +35499,8 @@ cc_prebuilt_library_shared {
                 "arm.graphics-V5-ndk",
                 "libhidlbase",
                 "libdrm",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "libgralloctypes-hot60",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "libgralloctypes-v35",
                 "libutils",
                 "libsync",
                 "libcutils",
@@ -35515,10 +35515,10 @@ cc_prebuilt_library_shared {
                 "libutilscallstack",
                 "vendor.mediatek.hardware.graphics-V1-ndk",
                 "libmtk_mali_user",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "liblog",
                 "libbase",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35577,7 +35577,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libpq_sec",
-                "libtinyxml2-hot60",
+                "libtinyxml2-v35",
                 "libcomposer_ext",
                 "libui",
                 "libgralloc_extra",
@@ -35595,8 +35595,8 @@ cc_prebuilt_library_shared {
                 "libpqxmlparser",
                 "libgz_uree",
                 "libaal_sec",
-                "android.frameworks.sensorservice-V1-ndk-hot60",
-                "android.hardware.sensors-V2-ndk-hot60",
+                "android.frameworks.sensorservice-V1-ndk-v35",
+                "android.hardware.sensors-V2-ndk-v35",
                 "libsensorndkbridge",
                 "vendor.mediatek.hardware.pq_aidl-V8-ndk",
                 "libc++",
@@ -35700,7 +35700,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2-hot60",
+    name: "libcodec2-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35708,7 +35708,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2-hot60.so",
+                "proprietary/vendor/lib64/libcodec2-v35.so",
             ],
             shared_libs: [
                 "libc++",
@@ -35724,7 +35724,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_aidl-hot60",
+    name: "libcodec2_aidl-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35732,19 +35732,19 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_aidl-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_aidl-v35.so",
             ],
             shared_libs: [
                 "server_configurable_flags",
                 "libaconfig_storage_read_api_cc",
-                "android.hardware.common-V2-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "android.hardware.media.bufferpool2-V2-ndk",
                 "android.hardware.media.c2-V1-ndk",
                 "libbase",
                 "libbinder_ndk",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_vndk-v35",
                 "libcutils",
                 "libhidlbase",
                 "liblog",
@@ -35755,7 +35755,7 @@ cc_prebuilt_library_shared {
                 "libstagefright_foundation",
                 "libui",
                 "libutils",
-                "libcodec2_hidl_plugin-hot60",
+                "libcodec2_hidl_plugin-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35782,18 +35782,18 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libEGL",
                 "libGLESv2",
-                "libgralloctypes-hot60",
+                "libgralloctypes-v35",
                 "libhidlbase",
-                "android.hardware.graphics.allocator@2.0-hot60",
-                "android.hardware.graphics.allocator@3.0-hot60",
-                "android.hardware.graphics.allocator@4.0-hot60",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@2.1-hot60",
-                "android.hardware.graphics.mapper@3.0-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "android.hardware.graphics.allocator@2.0-v35",
+                "android.hardware.graphics.allocator@3.0-v35",
+                "android.hardware.graphics.allocator@4.0-v35",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@2.1-v35",
+                "android.hardware.graphics.mapper@3.0-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libbase",
                 "libcutils",
                 "libutils",
@@ -35814,7 +35814,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hal_common-hot60",
+    name: "libcodec2_hal_common-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35822,12 +35822,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hal_common-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_hal_common-v35.so",
             ],
             shared_libs: [
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "liblog",
                 "libstagefright_foundation",
                 "server_configurable_flags",
@@ -35845,7 +35845,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hidl@1.0-hot60",
+    name: "libcodec2_hidl@1.0-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35853,21 +35853,21 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl@1.0-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_hidl@1.0-v35.so",
             ],
             shared_libs: [
                 "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
                 "android.hardware.media@1.0",
                 "android.hardware.media.bufferpool@2.0",
                 "android.hardware.media.c2@1.0",
                 "android.hardware.media.omx@1.0",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_vndk-v35",
                 "libcutils",
                 "libhidlbase",
                 "liblog",
@@ -35875,7 +35875,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin-hot60",
+                "libcodec2_hidl_plugin-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35889,7 +35889,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hidl@1.1-hot60",
+    name: "libcodec2_hidl@1.1-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35897,23 +35897,23 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl@1.1-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_hidl@1.1-v35.so",
             ],
             shared_libs: [
                 "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
                 "android.hardware.media@1.0",
                 "android.hardware.media.bufferpool@2.0",
                 "android.hardware.media.c2@1.0",
                 "android.hardware.media.c2@1.1",
                 "android.hardware.media.omx@1.0",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_hidl@1.0-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_hidl@1.0-v35",
+                "libcodec2_vndk-v35",
                 "libcutils",
                 "libhidlbase",
                 "liblog",
@@ -35921,7 +35921,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin-hot60",
+                "libcodec2_hidl_plugin-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35935,7 +35935,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hidl@1.2-hot60",
+    name: "libcodec2_hidl@1.2-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35943,13 +35943,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl@1.2-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_hidl@1.2-v35.so",
             ],
             shared_libs: [
                 "libshim_bqhelper",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.0-hot60",
+                "android.hardware.graphics.common@1.0-v35",
                 "android.hardware.media@1.0",
                 "android.hardware.media.bufferpool@2.0",
                 "android.hardware.media.c2@1.0",
@@ -35957,11 +35957,11 @@ cc_prebuilt_library_shared {
                 "android.hardware.media.c2@1.2",
                 "android.hardware.media.omx@1.0",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_hidl@1.0-hot60",
-                "libcodec2_hidl@1.1-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_hidl@1.0-v35",
+                "libcodec2_hidl@1.1-v35",
+                "libcodec2_vndk-v35",
                 "libcutils",
                 "libhidlbase",
                 "liblog",
@@ -35969,7 +35969,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libstagefright_bufferqueue_helper",
-                "libcodec2_hidl_plugin-hot60",
+                "libcodec2_hidl_plugin-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -35983,7 +35983,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_hidl_plugin-hot60",
+    name: "libcodec2_hidl_plugin-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -35991,12 +35991,12 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_hidl_plugin-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_hidl_plugin-v35.so",
             ],
             shared_libs: [
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "liblog",
                 "libutils",
                 "libc++",
@@ -36023,14 +36023,14 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_mtk_c2store.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libion",
                 "libion_mtk",
@@ -36064,8 +36064,8 @@ cc_prebuilt_library_shared {
                 "libaconfig_storage_read_api_cc",
                 "android.hardware.media.c2-V1-ndk",
                 "libbinder_ndk",
-                "libcodec2_aidl-hot60",
-                "libformatter-hot60",
+                "libcodec2_aidl-v35",
+                "libformatter-v35",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -36079,17 +36079,17 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "libcodec2_fsr",
                 "libpqparamparser",
-                "libcodec2_hal_common-hot60",
+                "libcodec2_hal_common-v35",
                 "libcamalgo.hdr2sdr",
                 "libtranlog",
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libion",
                 "libdmabufheap",
@@ -36127,8 +36127,8 @@ cc_prebuilt_library_shared {
                 "libaconfig_storage_read_api_cc",
                 "android.hardware.media.c2-V1-ndk",
                 "libbinder_ndk",
-                "libcodec2_aidl-hot60",
-                "libformatter-hot60",
+                "libcodec2_aidl-v35",
+                "libformatter-v35",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -36142,17 +36142,17 @@ cc_prebuilt_library_shared {
                 "libstagefright_aidl_bufferpool2",
                 "libcodec2_fsr",
                 "libpqparamparser",
-                "libcodec2_hal_common-hot60",
+                "libcodec2_hal_common-v35",
                 "libcamalgo.hdr2sdr",
                 "libtranlog",
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libcutils",
                 "liblog",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libion",
                 "libdmabufheap",
@@ -36174,7 +36174,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_soft_common-hot60",
+    name: "libcodec2_soft_common-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -36182,15 +36182,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_soft_common-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_soft_common-v35.so",
             ],
             shared_libs: [
                 "server_configurable_flags",
                 "libaconfig_storage_read_api_cc",
                 "libbase",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
                 "libcutils",
                 "liblog",
@@ -36209,7 +36209,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcodec2_vndk-hot60",
+    name: "libcodec2_vndk-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -36217,15 +36217,15 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcodec2_vndk-hot60.so",
+                "proprietary/vendor/lib64/libcodec2_vndk-v35.so",
             ],
             shared_libs: [
                 "server_configurable_flags",
                 "libaconfig_storage_read_api_cc",
                 "android.hardware.graphics.bufferqueue@2.0",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.common.fmq-V1-ndk-hot60",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.common.fmq-V1-ndk-v35",
                 "android.hardware.media.bufferpool@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
                 "android.hardware.media.c2-V1-ndk",
@@ -36234,7 +36234,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libdmabufheap",
                 "libfmq",
-                "libgralloctypes-hot60",
+                "libgralloctypes-v35",
                 "libhidlbase",
                 "libion",
                 "liblog",
@@ -36268,9 +36268,9 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_AIMEMC_plugin.so",
             ],
             shared_libs: [
-                "libcodec2-hot60",
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libnativewindow",
                 "libsfplugin_ccodec_utils",
@@ -36278,17 +36278,17 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libEGL",
                 "libGLESv2",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.allocator@2.0-hot60",
-                "android.hardware.graphics.allocator@3.0-hot60",
-                "android.hardware.graphics.allocator@4.0-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@2.1-hot60",
-                "android.hardware.graphics.mapper@3.0-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "libgralloctypes-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.allocator@2.0-v35",
+                "android.hardware.graphics.allocator@3.0-v35",
+                "android.hardware.graphics.allocator@4.0-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@2.1-v35",
+                "android.hardware.graphics.mapper@3.0-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "libgralloctypes-v35",
                 "libhidlbase",
                 "libbase",
                 "libcutils",
@@ -36320,9 +36320,9 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_AISR_plugin.so",
             ],
             shared_libs: [
-                "libcodec2-hot60",
-                "libcodec2_soft_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_soft_common-v35",
+                "libcodec2_vndk-v35",
                 "libcutils",
                 "libgralloc_extra",
                 "libnativewindow",
@@ -36331,17 +36331,17 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libEGL",
                 "libGLESv2",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.allocator@2.0-hot60",
-                "android.hardware.graphics.allocator@3.0-hot60",
-                "android.hardware.graphics.allocator@4.0-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@2.1-hot60",
-                "android.hardware.graphics.mapper@3.0-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "libgralloctypes-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.allocator@2.0-v35",
+                "android.hardware.graphics.allocator@3.0-v35",
+                "android.hardware.graphics.allocator@4.0-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.graphics.common@1.2-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@2.1-v35",
+                "android.hardware.graphics.mapper@3.0-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "libgralloctypes-v35",
                 "libhidlbase",
                 "libbase",
                 "libhardware",
@@ -36372,11 +36372,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_fa_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -36408,11 +36408,11 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libion",
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "liblog",
                 "libbase",
@@ -36444,11 +36444,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_mi_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -36479,11 +36479,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_qt_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -36514,11 +36514,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_roi_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -36549,11 +36549,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_rs_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libgralloc_extra",
                 "libdmabufheap",
                 "liblog",
@@ -36584,11 +36584,11 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcodec2_vpp_rs_tran_shju_plugin.so",
             ],
             shared_libs: [
-                "libcodec2_soft_common-hot60",
+                "libcodec2_soft_common-v35",
                 "libsfplugin_ccodec_utils",
                 "libstagefright_foundation",
-                "libcodec2-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_vndk-v35",
                 "libOpenCL",
                 "libui",
                 "libgralloc_extra",
@@ -36671,7 +36671,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libformatter-hot60",
+    name: "libformatter-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -36679,7 +36679,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libformatter-hot60.so",
+                "proprietary/vendor/lib64/libformatter-v35.so",
             ],
             shared_libs: [
                 "libion_mtk",
@@ -36753,8 +36753,8 @@ cc_prebuilt_library_shared {
                 "libnativewindow",
                 "libgralloc_extra",
                 "libhidlbase",
-                "libgralloctypes-hot60",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
+                "libgralloctypes-v35",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -36787,7 +36787,7 @@ cc_prebuilt_library_shared {
                 "libion",
                 "libdmabufheap",
                 "libutilscallstack",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -36812,7 +36812,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgralloc_metadata.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -36831,7 +36831,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgralloctypes-hot60",
+    name: "libgralloctypes-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -36839,13 +36839,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libgralloctypes-hot60.so",
+                "proprietary/vendor/lib64/libgralloctypes-v35.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libhidlbase",
                 "liblog",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -36870,7 +36870,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgralloctypes_mtk.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.mapper@4.0-hot60",
+                "android.hardware.graphics.mapper@4.0-v35",
                 "libhidlbase",
                 "libhardware",
                 "libcutils",
@@ -36890,7 +36890,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libgrallocusage-hot60",
+    name: "libgrallocusage-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -36898,10 +36898,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libgrallocusage-hot60.so",
+                "proprietary/vendor/lib64/libgrallocusage-v35.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.allocator@2.0-hot60",
+                "android.hardware.graphics.allocator@2.0-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -36984,7 +36984,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libged",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37154,7 +37154,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2-hot60",
+                "libtinyxml2-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37182,7 +37182,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2-hot60",
+                "libtinyxml2-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37240,7 +37240,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libhardware",
                 "libhardware_legacy",
-                "libtinyxml2-hot60",
+                "libtinyxml2-v35",
                 "libpqxmlparser",
                 "libc++",
                 "libc",
@@ -37280,7 +37280,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libtinyxml2-hot60",
+    name: "libtinyxml2-v35",
     owner: "tecno",
     strip: {
         none: true,
@@ -37288,7 +37288,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libtinyxml2-hot60.so",
+                "proprietary/vendor/lib64/libtinyxml2-v35.so",
             ],
             shared_libs: [
                 "liblog",
@@ -37391,13 +37391,13 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/mt6789/libmtkcam_grallocutils.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
-                "android.hardware.graphics.allocator@2.0-hot60",
-                "android.hardware.graphics.allocator@4.0-hot60",
-                "android.hardware.graphics.mapper@2.0-hot60",
-                "android.hardware.graphics.mapper@4.0-hot60",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
+                "android.hardware.graphics.allocator@2.0-v35",
+                "android.hardware.graphics.allocator@4.0-v35",
+                "android.hardware.graphics.mapper@2.0-v35",
+                "android.hardware.graphics.mapper@4.0-v35",
+                "android.hardware.graphics.common@1.2-v35",
                 "libgralloc_extra",
                 "liblog",
                 "libutils",
@@ -37408,7 +37408,7 @@ cc_prebuilt_library_shared {
                 "libmtkcam_ulog",
                 "libhidlbase",
                 "libhardware",
-                "libgralloctypes-hot60",
+                "libgralloctypes-v35",
                 "libbinder_ndk",
                 "libvndksupport",
                 "libc++",
@@ -37569,7 +37569,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37648,7 +37648,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37674,7 +37674,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37700,8 +37700,8 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.common-V2-ndk-hot60",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.common-V2-ndk-v35",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37755,7 +37755,7 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "liblog",
                 "libutils",
-                "android.hardware.graphics.composer3-V4-ndk-hot60",
+                "android.hardware.graphics.composer3-V4-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
@@ -37785,11 +37785,11 @@ cc_prebuilt_binary {
                 "libaconfig_storage_read_api_cc",
                 "libbase",
                 "liblog",
-                "libcodec2-hot60",
-                "libcodec2_hal_common-hot60",
-                "libcodec2_vndk-hot60",
+                "libcodec2-v35",
+                "libcodec2_hal_common-v35",
+                "libcodec2_vndk-v35",
                 "libutils",
-                "libcodec2_aidl-hot60",
+                "libcodec2_aidl-v35",
                 "libcutils",
                 "libavservices_minijail",
                 "libbinder",
@@ -37834,14 +37834,14 @@ cc_prebuilt_binary {
                 "libutilscallstack",
                 "vendor.mediatek.hardware.graphics-V1-ndk",
                 "libmtk_mali_user",
-                "android.hardware.graphics.common@1.2-hot60",
+                "android.hardware.graphics.common@1.2-v35",
                 "libbase",
                 "liblog",
                 "libutils",
                 "libbinder_ndk",
-                "android.hardware.graphics.allocator-V2-ndk-hot60",
+                "android.hardware.graphics.allocator-V2-ndk-v35",
                 "android.hardware.graphics.allocator-V2-mediatek",
-                "android.hardware.graphics.common-V6-ndk-hot60",
+                "android.hardware.graphics.common-V6-ndk-v35",
                 "libc++",
                 "libc",
                 "libm",
